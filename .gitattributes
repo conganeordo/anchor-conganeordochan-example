@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.dll binary
+*.so binary
+*.dylib binary
+*.png binary
+*.webp binary
+*.json -text
